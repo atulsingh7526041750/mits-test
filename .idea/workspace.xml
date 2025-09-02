@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="093166cd-7f8d-4974-a370-5b6ace772318" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/transunion/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/transunion/EmployeeEqualsOnly.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/transunion/EmployeeHashOnly.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/transunion/EmployeePojo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/transunion/EmployeeWithHashCodeEquals.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/transunion/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/transunion/BasicTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/transunion/ConcurrencyTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/transunion/EmployeeTreeSetTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/transunion/HashSetBehaviorTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/transunion/StreamTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/transunion/TryWithResourcesTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="workspaceImportEnabled" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="326OTP2NzGExHfDePgTgXtjXB4G" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "D:/JUNIT FOLDER/JUNIT LEARNING"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.transunion" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.BasicTest">
+    <configuration name="BasicTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="TransunionProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.transunion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.transunion" />
+      <option name="MAIN_CLASS_NAME" value="org.transunion.BasicTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ConcurrencyTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="TransunionProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.transunion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.transunion" />
+      <option name="MAIN_CLASS_NAME" value="org.transunion.ConcurrencyTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StreamTest.squareAllEvenNumber" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="TransunionProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.transunion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.transunion" />
+      <option name="MAIN_CLASS_NAME" value="org.transunion.StreamTest" />
+      <option name="METHOD_NAME" value="squareAllEvenNumber" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StreamTest.squareAllNumbers" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="TransunionProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.transunion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.transunion" />
+      <option name="MAIN_CLASS_NAME" value="org.transunion.StreamTest" />
+      <option name="METHOD_NAME" value="squareAllNumbers" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TryWithResourcesTest.resourceIsClosedAfterTry" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="TransunionProject" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.transunion.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.transunion" />
+      <option name="MAIN_CLASS_NAME" value="org.transunion.TryWithResourcesTest" />
+      <option name="METHOD_NAME" value="resourceIsClosedAfterTry" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.BasicTest" />
+        <item itemvalue="JUnit.ConcurrencyTest" />
+        <item itemvalue="JUnit.TryWithResourcesTest.resourceIsClosedAfterTry" />
+        <item itemvalue="JUnit.StreamTest.squareAllEvenNumber" />
+        <item itemvalue="JUnit.StreamTest.squareAllNumbers" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="093166cd-7f8d-4974-a370-5b6ace772318" name="Changes" comment="" />
+      <created>1756737565203</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756737565203</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/transunion/BasicTest.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
